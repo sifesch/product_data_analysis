@@ -1,0 +1,6 @@
+*.csv
+*.Identifier
+*__pycache__
+*.vscode
+*venv
+*.venv

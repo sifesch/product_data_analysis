@@ -1,0 +1,18 @@
+{
+    "SCHEMA_USER_UNFRIENDLY_A": {
+    "Attributname": {"type": "str"},
+    "Artikelbeschreibung": {"type": "str"},
+    "Gruppenart": {"type": "str"}
+  },
+  "SCHEMA_USER_UNFRIENDLY_B": {
+    "GTIN": {"type": "str"}
+  },
+  "SCHEMA_USER_FRIENDLY_A": {
+    "Kurztext_2": {"type": "str"},
+    "Werkslistenpreis_Preiswert": {"type": "str"}
+  },
+  "SCHEMA_USER_FRIENDLY_B": {
+    "Kurztext_1": {"type": "str"},
+    "Kurztext_2": {"type": "str"}
+  }
+}

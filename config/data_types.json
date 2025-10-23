@@ -1,0 +1,26 @@
+{
+  "Product_Columns": {
+    "date_columns": [
+      "Gueltigkeitsbeginn",
+      "Gueltigkeitsende",
+      "Auslaufdatum",
+      "Baujahr_von",
+      "Baujahr_bis"
+    ],
+    "numeric_columns": [
+      "Laenge",
+      "Breite",
+      "Hoehe",
+      "VPE_1_Menge",
+      "VPE_1_Laenge",
+      "VPE_1_Breite",
+      "VPE_1_Hoehe",
+      "VPE_1_Gewicht",
+      "VPE_2_Menge",
+      "VPE_2_Laenge",
+      "VPE_2_Breite",
+      "VPE_2_Hoehe",
+      "VPE_2_Gewicht"
+    ]
+  }
+}
